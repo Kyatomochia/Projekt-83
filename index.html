@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>eww</title>
+</head>
+<body>
+    <form>
+        <label for="rok">Podaj rok urodzenia: </label><br>
+        <input type="number" name="rok" id="rok"> <button type="button" onclick="spr()">Sprawdź</button>
+        <p id="wynik"></p>
+        <p id="prj"></p>
+    </form>
+    <script>
+        function spr() {
+            let rok = parseFloat(document.getElementById("rok").value) || 0;
+            let wiek = 2026 - rok;
+
+            document.getElementById("wynik").innerHTML = "Masz/Będziesz miał tyle " + wiek + " lat.";
+
+            if (wiek < 18) {
+            document.getElementById("prj").innerHTML = "Nie możesz mieć prawa jazdy i nie możesz być prezydentem";
+           } else if (wiek <= 35) {
+            document.getElementById("prj").innerHTML = "Możesz mieć prawa jazdy ale nie możesz być prezydentem";
+            } else {
+            document.getElementById("prj").innerHTML = "Możesz mieć prawa jazdy i możesz być prezydentem";
+            }
+        }
+    </script>
+</body>
+</html>
