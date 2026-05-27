@@ -17,13 +17,17 @@
             let rok = parseFloat(document.getElementById("rok").value) || 0;
             let wiek = 2026 - rok;
 
-            document.getElementById("wynik").innerHTML = "Masz/Będziesz miał tyle " + wiek + " lat.";
-
-            if (wiek < 18) {
+            if (wiek < 0) {
+            document.alert = "Wystąpił błąd masz wiek mniejszy od zera";
+            }
+            else if (wiek < 18) {
+                document.getElementById("wynik").innerHTML = "Masz/Będziesz miał tyle " + wiek + " lat.";
             document.getElementById("prj").innerHTML = "Nie możesz mieć prawa jazdy i nie możesz być prezydentem";
            } else if (wiek <= 35) {
+                document.getElementById("wynik").innerHTML = "Masz/Będziesz miał tyle " + wiek + " lat.";
             document.getElementById("prj").innerHTML = "Możesz mieć prawa jazdy ale nie możesz być prezydentem";
             } else {
+                document.getElementById("wynik").innerHTML = "Masz/Będziesz miał tyle " + wiek + " lat.";
             document.getElementById("prj").innerHTML = "Możesz mieć prawa jazdy i możesz być prezydentem";
             }
         }
